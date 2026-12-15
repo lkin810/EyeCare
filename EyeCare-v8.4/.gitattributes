@@ -1,0 +1,17 @@
+# 统一换行符：仓库内以 LF 存储，检出时按平台处理
+* text=auto eol=lf
+
+# Windows 批处理必须是 CRLF，否则在 cmd 下无法运行
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 脚本保持 LF，Windows 的 Git Bash 也能执行
+*.sh text eol=lf
+*.py text eol=lf
+
+# 二进制文件不做任何转换
+*.ico binary
+*.png binary
+*.jpg binary
+*.exe binary
+*.pdf binary
