@@ -1,0 +1,41 @@
+# ---- 编译产物 ----
+*.exe
+*.o
+*.obj
+*.res
+*.a
+*.lib
+*.pdb
+*.ilk
+
+# ---- 构建目录 ----
+build/
+Build/
+build_verify/
+cmake-build-*/
+out/
+
+# ---- 发布包 ----
+*.zip
+
+# ---- 本地调试产物 ----
+*.log
+debug.log
+stats.dat
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+.vs/
+*.swp
+*.swo
+*~
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
