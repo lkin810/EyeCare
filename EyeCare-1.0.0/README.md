@@ -13,7 +13,7 @@
 
 | 主界面 | 自定义策略 |
 |---|---|
-| ![主界面](docs/screenshots/01-main.png) | ![自定义模式](docs/screenshots/02-custom-mode.png) |
+| ![主界面](screenshots/01-main.png) | ![自定义模式](screenshots/02-custom-mode.png) |
 
 ---
 
@@ -123,13 +123,10 @@ EyeCare/
 │   └── ec_app.cpp              # 入口、单实例、消息循环
 ├── tests/
 │   └── eyecare_regression_test.py   # 10 场景回归测试
-├── docs/
-│   ├── DEVELOPMENT.md          # 架构与开发说明
-│   ├── GRAYBOX_TEST_CHECKLIST.md
-│   └── screenshots/            # 界面截图
+├── screenshots/                # 界面截图
 ├── .github/workflows/build.yml # CI：编译 + 回归测试
 ├── EyeCare.rc / resource.h / EyeCare.manifest / EyeCare.ico
-├── LICENSE / README.md / CHANGELOG.md
+├── LICENSE / README.md
 ```
 
 **关键设计**
@@ -175,21 +172,11 @@ python3 tests/eyecare_regression_test.py
 
 回归测试是针对提醒逻辑的 Python 状态机仿真（与 C++ 实现严格对应），覆盖计时、警告、去重、空闲补偿、锁屏解锁等 10 个场景。CI 会在每次 push 时自动执行编译与回归测试。
 
-实机验收请参考 [灰度测试清单](docs/GRAYBOX_TEST_CHECKLIST.md)。
-
 ---
 
 ## 已知限制
 
 - 125% 等非整数缩放比下，GDI+ 文字会落在半像素上，边缘略有抗锯齿模糊（放大字号可缓解，根治需更换渲染引擎）。
-
----
-
-## 文档
-
-- [CHANGELOG.md](CHANGELOG.md) —— 版本记录
-- [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) —— 架构、布局系统、状态生命周期表
-- [docs/GRAYBOX_TEST_CHECKLIST.md](docs/GRAYBOX_TEST_CHECKLIST.md) —— 发布前实机灰度清单
 
 ---
 
